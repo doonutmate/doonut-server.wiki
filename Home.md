@@ -1,1 +1,4 @@
-Welcome to the doonut-server wiki!
+* * *
+
+<br>
+<p align=center><img src="https://github.com/doonutmate/doonut-server/assets/95222741/f3c9d15d-ecc7-4810-9948-3928fbd4d2f6" width="400" height="400" /></p>
